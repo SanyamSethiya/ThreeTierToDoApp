@@ -10,7 +10,9 @@ metadata:
 spec:
   ingressClassName: alb
   rules:
-    - host: backend.amanpathakdevops.study
+    # Replace with your own domain
+    # Example: todo.example.com
+    - host: <YOUR_DOMAIN>
       http:
         paths:
           - path: /api
